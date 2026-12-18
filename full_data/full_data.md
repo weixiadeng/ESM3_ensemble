@@ -6,3 +6,4 @@ There are 373 NMR PDB entries have mean pairwise RMSD <= 2A.
 
 The following 9 PDB IDs (2KGL 2LI6 2M1H 2MOV 2ND5 5Y7L 6JTF 6XQJ 7PBH) have file parsing error, resulting 364 entries for the downstream WPCA analysis.
 
+The full list of NMR PDB IDs for 364 cases are in file `pdb_ids_clean.txt`.
